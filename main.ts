@@ -1,3 +1,10 @@
+// Starfall Labyrinth hand-in: copies this repository's game/ and
+// screenshots/ to the output directory and writes dossier.json there
+// with the vendored make.fun library, exactly as the gate rebuilds it.
+// The game itself is plain static files under game/ (index.html plus
+// ES modules, no network requests); screenshots/ holds four real
+// renders of it. Everything below is the starter's proven hand-in
+// machinery, kept intact so the dossier matches byte for byte.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
